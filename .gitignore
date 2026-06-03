@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.zip
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+debug/
+tests/
+docs/*
+!docs/
+!docs/CHANGELOG.md
+!docs/RELEASE_NOTES_v1_5.md
